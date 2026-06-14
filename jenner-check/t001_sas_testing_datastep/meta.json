@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sas_testing_datastep",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "3cad072e296b11a3fb9f2011dff0e825d7828530",
+  "source_commit": "fbbae4747a48bb01b9f72e039e529317851f1e6c",
+  "tier": "real_data",
+  "notes": "The repo's SAS_Testing.sas 'check that SAS can execute a simple step' DATA _null_ run, kept verbatim. The file's PROC SETINIT step (a license/site-info procedure) is omitted; the DATA step is the part that exercises the language."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_customer_count_sql",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "01e92a9f28c8a40ed1cb90fb6d0bb1a23fd6b780",
+  "source_commit": "fbbae4747a48bb01b9f72e039e529317851f1e6c",
+  "tier": "real_data",
+  "notes": "The repo's Customer_Count.sql 'select count(gender) from customers' run inside PROC SQL. A 12-row mock 'customers' table (autoexec) supplies the gender column the query reads, standing in for the external source not shipped in the repo. Output: customer_count=12."
+}
